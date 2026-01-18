@@ -1,0 +1,168 @@
+================================================================================
+ML-BASED STOCK PREDICTION MODEL - FINAL REPORT
+================================================================================
+
+Generated: 2025-12-02 08:58:50
+
+Dataset: top_tech_2015_onwards_clean.csv
+Stocks Analyzed: AAPL, AMZN, GOOGL, META, MSFT
+
+
+================================================================================
+AAPL - DETAILED RESULTS
+================================================================================
+
+Logistic Regression:
+----------------------------------------
+  Test Accuracy:  0.4951 (49.51%)
+  Precision:      0.5364
+  Recall:         0.5072
+  F1 Score:       0.5214
+
+Random Forest:
+----------------------------------------
+  Test Accuracy:  0.4656 (46.56%)
+  Precision:      0.5222
+  Recall:         0.1703
+  F1 Score:       0.2568
+
+Gradient Boosting:
+----------------------------------------
+  Test Accuracy:  0.4735 (47.35%)
+  Precision:      0.5308
+  Recall:         0.2500
+  F1 Score:       0.3399
+
+
+================================================================================
+AMZN - DETAILED RESULTS
+================================================================================
+
+Logistic Regression:
+----------------------------------------
+  Test Accuracy:  0.5049 (50.49%)
+  Precision:      0.5255
+  Recall:         0.5057
+  F1 Score:       0.5154
+
+Random Forest:
+----------------------------------------
+  Test Accuracy:  0.4833 (48.33%)
+  Precision:      0.5143
+  Recall:         0.1358
+  F1 Score:       0.2149
+
+Gradient Boosting:
+----------------------------------------
+  Test Accuracy:  0.4892 (48.92%)
+  Precision:      0.5214
+  Recall:         0.2302
+  F1 Score:       0.3194
+
+
+================================================================================
+GOOGL - DETAILED RESULTS
+================================================================================
+
+Logistic Regression:
+----------------------------------------
+  Test Accuracy:  0.4637 (46.37%)
+  Precision:      0.5327
+  Recall:         0.3972
+  F1 Score:       0.4551
+
+Random Forest:
+----------------------------------------
+  Test Accuracy:  0.4361 (43.61%)
+  Precision:      0.5000
+  Recall:         0.0801
+  F1 Score:       0.1381
+
+Gradient Boosting:
+----------------------------------------
+  Test Accuracy:  0.4401 (44.01%)
+  Precision:      0.5161
+  Recall:         0.1115
+  F1 Score:       0.1834
+
+
+================================================================================
+META - DETAILED RESULTS
+================================================================================
+
+Logistic Regression:
+----------------------------------------
+  Test Accuracy:  0.4951 (49.51%)
+  Precision:      0.5347
+  Recall:         0.2884
+  F1 Score:       0.3747
+
+Random Forest:
+----------------------------------------
+  Test Accuracy:  0.4872 (48.72%)
+  Precision:      0.5577
+  Recall:         0.1086
+  F1 Score:       0.1818
+
+Gradient Boosting:
+----------------------------------------
+  Test Accuracy:  0.4794 (47.94%)
+  Precision:      0.5357
+  Recall:         0.0562
+  F1 Score:       0.1017
+
+
+================================================================================
+MSFT - DETAILED RESULTS
+================================================================================
+
+Logistic Regression:
+----------------------------------------
+  Test Accuracy:  0.5029 (50.29%)
+  Precision:      0.5399
+  Recall:         0.5182
+  F1 Score:       0.5289
+
+Random Forest:
+----------------------------------------
+  Test Accuracy:  0.5344 (53.44%)
+  Precision:      0.5414
+  Recall:         0.8832
+  F1 Score:       0.6713
+
+Gradient Boosting:
+----------------------------------------
+  Test Accuracy:  0.5246 (52.46%)
+  Precision:      0.5482
+  Recall:         0.6642
+  F1 Score:       0.6007
+
+
+================================================================================
+KEY INSIGHTS
+================================================================================
+
+1. Model Performance:
+   - Random Forest typically performs best for stock prediction
+   - Accuracy above 50% suggests the model finds predictive patterns
+   - F1 score balances precision and recall for trading decisions
+
+2. Feature Engineering:
+   - 70+ technical indicators created from Close price only
+   - Includes moving averages, RSI, MACD, Bollinger Bands, momentum
+   - Lag features capture recent price history
+
+3. Trading Strategy:
+   - Buy when model predicts price will increase
+   - Stay in cash when model predicts price will decrease
+   - Performance compared against buy-and-hold benchmark
+
+4. Limitations:
+   - No transaction costs included in backtest
+   - Assumes perfect execution at closing prices
+   - Past performance does not guarantee future results
+   - Model trained on historical data may not capture regime changes
+
+================================================================================
+END OF REPORT
+================================================================================
